@@ -99,6 +99,7 @@
 * [Paid Community Writer Programs](https://github.com/malgamves/CommunityWriterPrograms) - A list of companies that have paid developer community writer programs.
 * [Who Pays Technical Writers?](https://whopaystechnicalwriters.com/?) - A curated collection of active publishers, publications, and agencies that pay fair rates for high-quality technical content.
 * [Diátaxis Documentation System](https://diataxis.fr) - A systematic approach to creating better documentation.
+* [DocsCI](https://snippetci.com) - Documentation CI pipeline: executes code examples in hermetic sandboxes, detects API drift against OpenAPI specs, runs accessibility checks, and posts PR comments with suggested fixes. Built for API/SDK teams.
 * [HackMD](https://hackmd.io) - Real-time collaboration on technical documentation in markdown.
 * [Dropbox Paper](https://dropbox.com/paper) - A flexible workspace for collaborative document-editing.
 * [Google Docs](https://docs.google.com) - Smart editing and styling tools to help you easily format text and paragraphs.
